@@ -1,0 +1,6 @@
+# Archivos de entorno y credenciales
+.env
+google-credentials.json
+
+# Carpeta de módulos de Node
+node_modules
